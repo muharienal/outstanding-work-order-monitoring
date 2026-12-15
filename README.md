@@ -64,8 +64,8 @@ Plant III runs maintenance jobs across several production units (ZA, Phonska/PA,
 ### Installation
 
 ```bash
-git clone https://github.com/muharienal/outstanding.git
-cd outstanding
+git clone https://github.com/muharienal/outstanding-work-order-monitoring.git
+cd outstanding-work-order-monitoring
 
 composer install
 yarn install && yarn dev
