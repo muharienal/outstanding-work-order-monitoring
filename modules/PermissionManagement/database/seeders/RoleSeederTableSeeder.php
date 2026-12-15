@@ -62,7 +62,7 @@ class RoleSeederTableSeeder extends Seeder
         }
 
         User::firstWhere('nik', '000000')->syncRoles('Super Admin');
-        User::firstWhere('nik', 'K201429')->syncRoles('Draf');
-        User::firstWhere('nik', 'K201680')->syncRoles('Draf');
+        User::firstWhere('nik', 'DRF001')->syncRoles('Draf');
+        User::firstWhere('nik', 'DRF002')->syncRoles('Draf');
     }
 }

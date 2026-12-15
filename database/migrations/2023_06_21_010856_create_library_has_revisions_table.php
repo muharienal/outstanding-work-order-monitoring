@@ -1,6 +1,6 @@
 <?php
 
-use App\Models\library;
+use App\Models\Library;
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\Schema;
@@ -16,7 +16,7 @@ return new class extends Migration
     {
         Schema::create('library_has_revisions', function (Blueprint $table) {
             $table->id();
-            $table->foreignIdFor(library::class);
+            $table->foreignIdFor(Library::class);
             $table->longText('content');
             $table->timestamps();
         });

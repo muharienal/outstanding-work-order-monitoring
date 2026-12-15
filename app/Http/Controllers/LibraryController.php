@@ -2,7 +2,7 @@
 
 namespace App\Http\Controllers;
 
-use App\Models\library;
+use App\Models\Library;
 use Illuminate\Http\Request;
 
 class LibraryController extends Controller
@@ -14,7 +14,7 @@ class LibraryController extends Controller
      */
     public function index()
     {
-        $libraries = library::all();
+        $libraries = Library::all();
 
         return view('library.index', compact('libraries'));
     }
@@ -40,7 +40,7 @@ class LibraryController extends Controller
 
         $request->file('pdf')->move(public_path('assets/libraries'), $name);
 
-        return library::create(array_merge(
+        return Library::create(array_merge(
             $request->all(),
             ['pdf' => $name]
         ))
@@ -53,7 +53,7 @@ class LibraryController extends Controller
      *
      * @return \Illuminate\Http\Response
      */
-    public function show(library $library)
+    public function show(Library $library)
     {
         //
     }
@@ -63,7 +63,7 @@ class LibraryController extends Controller
      *
      * @return \Illuminate\Http\Response
      */
-    public function edit(library $library)
+    public function edit(Library $library)
     {
         //
     }
@@ -83,7 +83,7 @@ class LibraryController extends Controller
      *
      * @return \Illuminate\Http\Response
      */
-    public function destroy(library $library)
+    public function destroy(Library $library)
     {
         //
     }
